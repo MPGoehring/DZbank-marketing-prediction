@@ -1,3 +1,7 @@
+# MacOS / R temporäre Dateien
+.DS_Store
+.Rhistory
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
